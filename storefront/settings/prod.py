@@ -5,12 +5,11 @@ import dj_database_url
 DEBUG = False
 SECRET_KEY = os.environ.get('SECRET_KEY')
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['storefront.com']
 
-DATABASE_URL = os.environ.get()
 
 DATABASES = {
-    'default': DATABASE_URL
+    'default': dj_database_url.config(default=os.environ.get('DATABASE_URL'))
 }
 
 
