@@ -5,7 +5,7 @@ import dj_database_url
 DEBUG = False
 SECRET_KEY = os.environ.get('SECRET_KEY')
 
-ALLOWED_HOSTS = ['storefront.com']
+ALLOWED_HOSTS = ['https://storefront-vikki.com/']
 
 
 DATABASES = {
